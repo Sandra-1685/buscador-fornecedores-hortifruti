@@ -1,2 +1,2 @@
 # buscador-fornecedores-hortifruti
-Buscardor de Fornecedores de Hortifruti
+Buscador de Fornecedores de Hortifruti
